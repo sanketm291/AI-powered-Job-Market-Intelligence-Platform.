@@ -1,0 +1,6 @@
+job_id,title,company,location,experience,skills,salary
+1,java developer,tcs,bengaluru,2,"java, spring boot, rest apis, sql",700000
+2,data engineer,infosys,hyderabad,3,"python, sql, spark, aws",1200000
+3,machine learning engineer,wipro,pune,2,"python, scikit-learn, tensorflow, nlp",1100000
+4,backend developer,accenture,bengaluru,4,"java, microservices, docker, aws",1300000
+5,data scientist,cognizant,chennai,3,"python, pandas, machine learning, sql",1250000

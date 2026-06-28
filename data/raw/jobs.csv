@@ -1,0 +1,6 @@
+job_id,title,company,location,experience,skills,salary
+1,Java Developer,TCS,Bangalore,2 years,"Java, Spring Boot, REST APIs, SQL",700000
+2,Data Engineer,Infosys,Hyderabad,3 years,"Python, SQL, Spark, AWS",1200000
+3,Machine Learning Engineer,Wipro,Pune,2 years,"Python, Scikit-learn, TensorFlow, NLP",1100000
+4,Backend Developer,Accenture,Bangalore,4 years,"Java, Microservices, Docker, AWS",1300000
+5,Data Scientist,Cognizant,Chennai,3 years,"Python, Pandas, Machine Learning, SQL",1250000
